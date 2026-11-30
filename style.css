@@ -212,3 +212,37 @@ footer {
         padding: 45px 20px;
     }
 }
+
+/* ABOUT PAGE */
+
+.page-hero {
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.page-hero h1 {
+    font-size: clamp(35px, 6vw, 55px);
+    color: #172333;
+    margin-bottom: 10px;
+}
+
+.page-hero p {
+    color: #526477;
+    font-size: 18px;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: auto;
+    padding: 55px 30px;
+}
+
+.about-content h2 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.about-content p {
+    color: #526477;
+    line-height: 1.8;
+}
