@@ -82,31 +82,41 @@ nav {
 /* HERO SECTION */
 
 .hero {
+    min-height: 480px;
+    padding: 100px 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
     background: linear-gradient(
-    135deg,
-    #D9EEFF,
-    #FFFFFF,
-    #C9E7FF
-);
+        135deg,
+        #D9EEFF,
+        #FFFFFF,
+        #C9E7FF
+    );
 }
 
 .hero h1 {
+    width: 100%;
     font-size: clamp(38px, 7vw, 68px);
     color: #172333;
     letter-spacing: 2px;
     margin-bottom: 12px;
+    text-align: center;
 }
 
 .hero p {
+    width: 100%;
     color: #526477;
     font-size: 18px;
     margin-bottom: 30px;
-    .hero h1,
-    .hero p {
-        width: 100%;
-        text-align: center;
-    }
+    text-align: center;
 }
+
 
 .hero-buttons {
     display: flex;
