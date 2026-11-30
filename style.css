@@ -1,7 +1,3 @@
-body {
-    background: red !important;
-}
-
 /* DIAMOND GAMING - MAIN STYLES */
 
 * {
@@ -15,12 +11,18 @@ html {
 }
 
 body {
-    background: #F5F8FC;
+    background: linear-gradient(
+        135deg,
+        #EAF5FF,
+        #F5F8FC,
+        #E3F1FF,
+        #F5F8FC
+    );
+    background-attachment: fixed;
     color: #172333;
     font-family: Arial, sans-serif;
     line-height: 1.6;
 }
-
 /* NAVIGATION */
 
 header {
