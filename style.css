@@ -50,18 +50,32 @@ nav {
 
 .nav-links {
     display: flex;
-    gap: 25px;
+    gap: 4px;
+    padding: 5px;
+    background: rgba(234, 245, 255, 0.85);
+    border: 1px solid #C9E3F8;
+    border-radius: 12px;
 }
 
 .nav-links a {
     color: #526477;
     text-decoration: none;
     font-size: 14px;
-    transition: color 0.2s;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: color 0.2s, background-color 0.2s;
 }
 
 .nav-links a:hover {
-    color: #168BDF;
+    color: #0875C4;
+    background: #FFFFFF;
+}
+
+.nav-links a:focus-visible {
+    color: #0875C4;
+    background: #FFFFFF;
+    outline: 2px solid #168BDF;
+    outline-offset: 2px;
 }
 
 .subscribe-button {
@@ -91,25 +105,6 @@ nav {
     align-items: center;
 
     text-align: center;
-    animation: hero-fade-in 0.9s ease-out both;
-}
-
-@keyframes hero-fade-in {
-    from {
-        opacity: 0;
-        transform: translateY(12px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .hero {
-        animation: none;
-    }
 }
 
 .hero h1 {
