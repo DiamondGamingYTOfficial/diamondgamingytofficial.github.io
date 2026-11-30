@@ -101,6 +101,11 @@ nav {
     color: #526477;
     font-size: 18px;
     margin-bottom: 30px;
+    .hero h1,
+    .hero p {
+        width: 100%;
+        text-align: center;
+    }
 }
 
 .hero-buttons {
