@@ -1,85 +1,132 @@
+
 ---
 permalink: /blog/
 ---
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<main class="blog-page">
+    <title>Blog | Diamond Gaming</title>
+    <meta name="description" content="Gaming, technology and project updates from Diamond Gaming.">
 
-    <section class="blog-hero">
-        <h1>THE DIAMOND GAMING BLOG</h1>
-        <p>Gaming, technology and project updates.</p>
-    </section>
+    <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+    <link rel="icon" type="image/png" href="{{ '/favicon.png' | relative_url }}">
 
-    {% assign featured = site.posts.first %}
+    <script src="{{ '/script.js' | relative_url }}" defer></script>
+</head>
 
-    {% if featured %}
-    <section class="blog-section">
-        <h2>FEATURED</h2>
+<body>
 
-        <a href="{{ featured.url | relative_url }}" class="blog-card">
-            {% if featured.image %}
-            <img src="{{ featured.image | relative_url }}"
-                 alt="{{ featured.title | escape }}">
-            {% else %}
-            <div class="blog-image-placeholder">DIAMOND GAMING</div>
-            {% endif %}
+    <header>
+        <nav>
+            <a href="/" class="logo">DIAMOND GAMING</a>
 
-            <div class="blog-card-content">
-                <span class="blog-category">
-                    {{ featured.categories | first | default: "GENERAL" | upcase }}
-                </span>
-
-                <h3>{{ featured.title }}</h3>
-
-                <span class="blog-date">
-                    {{ featured.date | date: "%d %B %Y" }}
-                </span>
-
-                <p>{{ featured.excerpt | strip_html | truncate: 150 }}</p>
-
-                <span class="blog-read-more">READ ARTICLE →</span>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/videos.html">Videos</a>
+                <a href="/blog/">Blog</a>
+                <a href="/projects.html">Projects</a>
+                <a href="/about.html">About</a>
             </div>
-        </a>
-    </section>
-    {% endif %}
 
-    <section class="blog-section">
-        <h2>LATEST POSTS</h2>
+            <a href="https://www.youtube.com/@DiamondGamingYTOfficial"
+               class="subscribe-button"
+               target="_blank"
+               rel="noopener noreferrer">
+                YouTube
+            </a>
+        </nav>
+    </header>
 
-        <div class="blog-post-list">
-            {% for post in site.posts offset:1 %}
+    <main class="blog-page">
 
-            <a href="{{ post.url | relative_url }}" class="blog-card">
+        <section class="blog-hero">
+            <h1>THE DIAMOND GAMING BLOG</h1>
+            <p>Gaming, technology and project updates.</p>
+        </section>
 
-                {% if post.image %}
-                <img src="{{ post.image | relative_url }}"
-                     alt="{{ post.title | escape }}">
+        {% assign featured = site.posts.first %}
+
+        {% if featured %}
+        <section class="blog-section">
+            <h2>FEATURED</h2>
+
+            <a href="{{ featured.url | relative_url }}" class="blog-card">
+
+                {% if featured.image %}
+                <img src="{{ featured.image | relative_url }}"
+                     alt="{{ featured.title | escape }}">
                 {% else %}
                 <div class="blog-image-placeholder">DIAMOND GAMING</div>
                 {% endif %}
 
                 <div class="blog-card-content">
                     <span class="blog-category">
-                        {{ post.categories | first | default: "GENERAL" | upcase }}
+                        {{ featured.categories | first | default: "GENERAL" | upcase }}
                     </span>
 
-                    <h3>{{ post.title }}</h3>
+                    <h3>{{ featured.title }}</h3>
 
                     <span class="blog-date">
-                        {{ post.date | date: "%d %B %Y" }}
+                        {{ featured.date | date: "%d %B %Y" }}
                     </span>
 
-                    <p>{{ post.excerpt | strip_html | truncate: 150 }}</p>
+                    <p>{{ featured.excerpt | strip_html | truncate: 150 }}</p>
 
                     <span class="blog-read-more">READ ARTICLE →</span>
                 </div>
 
             </a>
+        </section>
+        {% endif %}
 
-            {% else %}
-                <p>No other posts yet. Check back soon!</p>
-            {% endfor %}
-        </div>
-    </section>
+        <section class="blog-section">
+            <h2>LATEST POSTS</h2>
 
-</main>
+            <div class="blog-post-list">
+                {% for post in site.posts offset:1 %}
+
+                <a href="{{ post.url | relative_url }}" class="blog-card">
+
+                    {% if post.image %}
+                    <img src="{{ post.image | relative_url }}"
+                         alt="{{ post.title | escape }}">
+                    {% else %}
+                    <div class="blog-image-placeholder">DIAMOND GAMING</div>
+                    {% endif %}
+
+                    <div class="blog-card-content">
+                        <span class="blog-category">
+                            {{ post.categories | first | default: "GENERAL" | upcase }}
+                        </span>
+
+                        <h3>{{ post.title }}</h3>
+
+                        <span class="blog-date">
+                            {{ post.date | date: "%d %B %Y" }}
+                        </span>
+
+                        <p>{{ post.excerpt | strip_html | truncate: 150 }}</p>
+
+                        <span class="blog-read-more">READ ARTICLE →</span>
+                    </div>
+
+                </a>
+
+                {% else %}
+                    <p>No other posts yet. Check back soon!</p>
+                {% endfor %}
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Diamond Gaming. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
