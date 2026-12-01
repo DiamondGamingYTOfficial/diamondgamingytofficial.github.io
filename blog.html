@@ -1,1 +1,85 @@
+---
+permalink: /blog/
+---
 
+
+<main class="blog-page">
+
+    <section class="blog-hero">
+        <h1>THE DIAMOND GAMING BLOG</h1>
+        <p>Gaming, technology and project updates.</p>
+    </section>
+
+    {% assign featured = site.posts.first %}
+
+    {% if featured %}
+    <section class="blog-section">
+        <h2>FEATURED</h2>
+
+        <a href="{{ featured.url | relative_url }}" class="blog-card">
+            {% if featured.image %}
+            <img src="{{ featured.image | relative_url }}"
+                 alt="{{ featured.title | escape }}">
+            {% else %}
+            <div class="blog-image-placeholder">DIAMOND GAMING</div>
+            {% endif %}
+
+            <div class="blog-card-content">
+                <span class="blog-category">
+                    {{ featured.categories | first | default: "GENERAL" | upcase }}
+                </span>
+
+                <h3>{{ featured.title }}</h3>
+
+                <span class="blog-date">
+                    {{ featured.date | date: "%d %B %Y" }}
+                </span>
+
+                <p>{{ featured.excerpt | strip_html | truncate: 150 }}</p>
+
+                <span class="blog-read-more">READ ARTICLE →</span>
+            </div>
+        </a>
+    </section>
+    {% endif %}
+
+    <section class="blog-section">
+        <h2>LATEST POSTS</h2>
+
+        <div class="blog-post-list">
+            {% for post in site.posts offset:1 %}
+
+            <a href="{{ post.url | relative_url }}" class="blog-card">
+
+                {% if post.image %}
+                <img src="{{ post.image | relative_url }}"
+                     alt="{{ post.title | escape }}">
+                {% else %}
+                <div class="blog-image-placeholder">DIAMOND GAMING</div>
+                {% endif %}
+
+                <div class="blog-card-content">
+                    <span class="blog-category">
+                        {{ post.categories | first | default: "GENERAL" | upcase }}
+                    </span>
+
+                    <h3>{{ post.title }}</h3>
+
+                    <span class="blog-date">
+                        {{ post.date | date: "%d %B %Y" }}
+                    </span>
+
+                    <p>{{ post.excerpt | strip_html | truncate: 150 }}</p>
+
+                    <span class="blog-read-more">READ ARTICLE →</span>
+                </div>
+
+            </a>
+
+            {% else %}
+                <p>No other posts yet. Check back soon!</p>
+            {% endfor %}
+        </div>
+    </section>
+
+</main>
