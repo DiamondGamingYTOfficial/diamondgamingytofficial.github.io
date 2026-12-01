@@ -246,3 +246,130 @@ footer {
     color: #526477;
     line-height: 1.8;
 }
+
+
+/* BLOG PAGE */
+
+.blog-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+}
+
+.blog-hero {
+    text-align: center;
+    padding: 75px 20px;
+    margin-bottom: 45px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #D9EEFF, #FFFFFF, #C9E7FF);
+}
+
+.blog-hero h1 {
+    font-size: clamp(28px, 5vw, 44px);
+    color: #172333;
+    margin-bottom: 12px;
+}
+
+.blog-hero p {
+    color: #40566B;
+    font-size: 17px;
+}
+
+.blog-section {
+    margin-bottom: 50px;
+}
+
+.blog-section h2 {
+    font-size: 25px;
+    margin-bottom: 22px;
+    color: #172333;
+}
+
+.blog-post-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.blog-card {
+    display: block;
+    background: #FFFFFF;
+    border: 1px solid #DFE7F0;
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #172333;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.blog-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(30, 90, 140, 0.12);
+}
+
+.blog-card img,
+.blog-image-placeholder {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.blog-image-placeholder {
+    background: linear-gradient(135deg, #D9EEFF, #A9D8FF);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1769A5;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.blog-card-content {
+    padding: 25px;
+}
+
+.blog-category {
+    display: inline-block;
+    color: #168BDF;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.blog-card h3 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.blog-date {
+    color: #718096;
+    font-size: 13px;
+}
+
+.blog-card p {
+    color: #536477;
+    line-height: 1.6;
+    margin: 14px 0;
+}
+
+.blog-read-more {
+    color: #168BDF;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .blog-card img,
+    .blog-image-placeholder {
+        height: 190px;
+    }
+
+    .blog-card-content {
+        padding: 20px;
+    }
+
+    .blog-card h3 {
+        font-size: 21px;
+    }
+}
