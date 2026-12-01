@@ -250,76 +250,58 @@ footer {
 
 /* BLOG PAGE */
 
-.blog-page {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 40px 20px 80px;
-}
-
-.blog-hero {
-    text-align: center;
-    padding: 75px 20px;
-    margin-bottom: 45px;
-    border-radius: 18px;
-    background: linear-gradient(135deg, #D9EEFF, #FFFFFF, #C9E7FF);
-}
-
-.blog-hero h1 {
-    font-size: clamp(28px, 5vw, 44px);
-    color: #172333;
-    margin-bottom: 12px;
-}
-
-.blog-hero p {
-    color: #40566B;
-    font-size: 17px;
-}
-
 .blog-section {
-    margin-bottom: 50px;
+    margin-bottom: 25px;
 }
 
 .blog-section h2 {
-    font-size: 25px;
-    margin-bottom: 22px;
+    font-size: 28px;
+    margin-bottom: 20px;
     color: #172333;
 }
 
 .blog-post-list {
     display: flex;
     flex-direction: column;
-    gap: 25px;
+    gap: 20px;
 }
 
 .blog-card {
     display: block;
-    background: #FFFFFF;
-    border: 1px solid #DFE7F0;
-    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid #C9E3F8;
+    border-radius: 12px;
     overflow: hidden;
     text-decoration: none;
     color: #172333;
-    transition: transform 0.2s, box-shadow 0.2s;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
 }
 
 .blog-card:hover {
-    transform: translateY(-4px);
+    transform: translateY(-3px);
+    border-color: #168BDF;
     box-shadow: 0 8px 25px rgba(30, 90, 140, 0.12);
+}
+
+.blog-card:focus-visible {
+    outline: 2px solid #168BDF;
+    outline-offset: 3px;
 }
 
 .blog-card img,
 .blog-image-placeholder {
+    display: block;
     width: 100%;
     height: 260px;
     object-fit: cover;
 }
 
 .blog-image-placeholder {
-    background: linear-gradient(135deg, #D9EEFF, #A9D8FF);
+    background: linear-gradient(135deg, #EAF5FF, #C9E7FF);
     display: flex;
     justify-content: center;
     align-items: center;
-    color: #1769A5;
+    color: #0875C4;
     font-weight: bold;
     letter-spacing: 2px;
 }
@@ -334,7 +316,7 @@ footer {
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 1px;
-    margin-bottom: 12px;
+    margin-bottom: 8px;
 }
 
 .blog-card h3 {
@@ -348,13 +330,13 @@ footer {
 }
 
 .blog-card p {
-    color: #536477;
+    color: #526477;
     line-height: 1.6;
     margin: 14px 0;
 }
 
 .blog-read-more {
-    color: #168BDF;
+    color: #0875C4;
     font-weight: bold;
     font-size: 13px;
 }
