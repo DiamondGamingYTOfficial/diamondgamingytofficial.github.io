@@ -1,0 +1,6 @@
+title: Diamond Gaming
+description: Gaming and tech videos from a young creator.
+
+markdown: kramdown
+
+permalink: /blog/:year/:month/:day/:title/
